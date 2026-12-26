@@ -13,7 +13,7 @@ OUT_DIR="$SCRIPT_DIR/wasm"
 TARGET="wasm32-unknown-unknown"
 OUT_NAME="sketch_core_wasm"
 PACKAGE_NAME="@apollohg/sketch-core-wasm"
-REPOSITORY_URL="git+https://github.com/apollohg/react-native-sketch-canvas.git"
+REPOSITORY_URL="git+https://github.com/ApolloHG/react-native-sketch-canvas.git"
 REGISTRY_URL="https://npm.pkg.github.com"
 SEMVER_PATTERN='^[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?(\+[0-9A-Za-z.-]+)?$'
 

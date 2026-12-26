@@ -6,7 +6,7 @@
     "homepage": "https://github.com/apollohg/react-native-sketch-canvas",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/apollohg/react-native-sketch-canvas.git"
+        "url": "git+https://github.com/ApolloHG/react-native-sketch-canvas.git"
     },
     "main": "dist/index.js",
     "module": "dist/index.js",
